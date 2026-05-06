@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.pid
+.server.*
+server-real.*
+deploy-domain/
+deploy-static/
+*.tgz
+imagenes/
+*.zip
+contact-sheet.jpg
+433177129_122098694474267220_6540573614429058105_n.jpg
+ChatGPT Image 4 may 2026, 17_15_14.png
+static/img/gallery/gallery-09-pinas.jpg
+static/img/rooms/suite-imperial.jpeg
+.env
+.venv/
+venv/
